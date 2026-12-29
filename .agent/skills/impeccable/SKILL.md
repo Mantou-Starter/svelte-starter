@@ -33,7 +33,7 @@ Do not invent product truth that is missing from `PRODUCT.md`.
 
 ## Project-specific design contract
 
-Impeccable governs design judgement; shadcn-svelte governs reusable primitive implementation.
+Impeccable governs design judgement; StyleX handles component styles.
 
 ```text
 routes / features
@@ -42,10 +42,9 @@ src/lib/components/site
       ↓
 src/lib/components/ui
       ↓
-shadcn-svelte registry source
+StyleX
 ```
 
-- Before inventing a common primitive, search shadcn-svelte.
 - Keep product-specific composition in `src/lib/components/site` or feature components.
 - Use semantic design tokens unless the approved design system requires otherwise.
 - Preserve accessibility behavior from generated primitives.

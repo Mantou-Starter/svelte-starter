@@ -1,6 +1,6 @@
 # Svelte Starter
 
-Reusable SvelteKit starter for Cloudflare Workers with async load, Remote Functions, shadcn-svelte UI, and Cloudflare-native storage.
+Reusable SvelteKit starter for Cloudflare Workers with async load, Remote Functions, StyleX UI, and Cloudflare-native storage.
 
 ## Core idea
 
@@ -35,9 +35,8 @@ https://github.com/mattpocock/skills
 - Cloudflare KV
 - Cloudflare R2
 - Zod
-- Tailwind CSS 4
-- shadcn-svelte
 - Bun
+- StyleX
 - official Svelte AI/MCP workflow
 - Impeccable design workflow
 - Matt Pocock intent/spec/TDD/review skills
@@ -188,30 +187,15 @@ For Svelte code:
 
 ```bash
 bun run svelte:sections
-bun run svelte:docs -- "<section1>,<section2>"
-bun run svelte:fix -- ./src/routes/+page.svelte
+bun run svelte:docs "<section1>,<section2>"
+bun run svelte:fix ./src/routes/+page.svelte
 ```
 
 The official `svelte-code-writer` and `svelte-core-bestpractices` skills should be loaded when supported.
 
 ## UI workflow
 
-```text
-Impeccable design judgement
-          ↓
-src/lib/components/site
-          ↓
-src/lib/components/ui
-          ↓
-shadcn-svelte registry source
-```
-
-`components.json` is preconfigured for SvelteKit + Tailwind 4 with the `new-york` style.
-
-```bash
-bun run ui:add -- button card dialog tabs
-bun run ui:skill:install
-```
+See `UI.md` for StyleX usage and reusable Svelte components.
 
 ## Useful commands
 
@@ -227,13 +211,10 @@ bun run db:generate
 bun run db:migrate:local
 bun run db:migrate:remote
 
-bun run ui:init
-bun run ui:add -- button card dialog tabs
-bun run ui:skill:install
 
 bun run svelte:sections
-bun run svelte:docs -- "remote-functions,load"
-bun run svelte:fix -- ./src/routes/+page.svelte
+bun run svelte:docs "remote-functions,load"
+bun run svelte:fix ./src/routes/+page.svelte
 
 bun run design:install
 bun run design:check
@@ -249,7 +230,6 @@ AGENTS.md
 .agent/
 ├── skills/
 │   ├── svelte-project/
-│   ├── shadcn-svelte/
 │   ├── impeccable/
 │   ├── project-intent/
 │   ├── grill-me/
@@ -263,7 +243,6 @@ AGENTS.md
 │   └── code-review/
 └── references/
     ├── svelte-ai.md
-    ├── shadcn-svelte.md
     ├── impeccable.md
     ├── git-workflow.md
     └── matt-pocock-skills.md

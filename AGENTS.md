@@ -69,9 +69,8 @@ When available, load the official `svelte-code-writer` and `svelte-core-bestprac
 - Cloudflare KV
 - Cloudflare R2
 - Zod for Remote Function input validation
-- Tailwind CSS 4
-- shadcn-svelte source-owned UI primitives
 - Bun
+- StyleX
 - Impeccable for frontend design quality
 - Matt Pocock alignment/spec/TDD/review skills
 - runtime sitemap
@@ -159,24 +158,7 @@ Do not casually remove these flags. When upgrading Svelte/SvelteKit, verify the 
 
 ## UI architecture
 
-```text
-routes / features
-      ↓
-src/lib/components/site
-      ↓
-src/lib/components/ui
-      ↓
-shadcn-svelte generated source
-```
-
-- Read `components.json` and `UI.md` before reusable UI work.
-- Check shadcn-svelte before building a common primitive manually.
-- Use `bun run ui:add -- <component...>`.
-- Preserve accessibility behavior and Bits UI semantics in generated primitives.
-- Use Impeccable for substantial design judgement.
-- Run Svelte autofixer after generated or modified Svelte files.
-
-See `.agent/skills/shadcn-svelte/SKILL.md`.
+Read `UI.md` before UI work. Use StyleX for component styling and run Svelte autofixer on changed components.
 
 ## Data and Cloudflare bindings
 
