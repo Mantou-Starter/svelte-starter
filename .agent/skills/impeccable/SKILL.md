@@ -15,8 +15,8 @@ Official source:
 - https://github.com/pbakaus/impeccable
 
 ```bash
-npm run design:install
-npm run design:update
+bun run design:install
+bun run design:update
 ```
 
 ## Project context order
@@ -33,7 +33,7 @@ Do not invent product truth that is missing from `PRODUCT.md`.
 
 ## Project-specific design contract
 
-Impeccable governs design judgement; shadcn-svelte governs reusable primitive implementation.
+Impeccable governs design judgement; StyleX handles component styles.
 
 ```text
 routes / features
@@ -42,10 +42,9 @@ src/lib/components/site
       ↓
 src/lib/components/ui
       ↓
-shadcn-svelte registry source
+StyleX
 ```
 
-- Before inventing a common primitive, search shadcn-svelte.
 - Keep product-specific composition in `src/lib/components/site` or feature components.
 - Use semantic design tokens unless the approved design system requires otherwise.
 - Preserve accessibility behavior from generated primitives.
@@ -56,21 +55,21 @@ shadcn-svelte registry source
 Before shipping meaningful UI changes:
 
 ```bash
-npm run design:detect
+bun run design:detect
 ```
 
 Focused targets:
 
 ```bash
-npx impeccable detect src/routes/+page.svelte
-npx impeccable detect http://localhost:5173
+bunx impeccable detect src/routes/+page.svelte
+bunx impeccable detect http://localhost:5173
 ```
 
 ## Upstream synchronization
 
 ```bash
-npm run design:check
-npm run design:update
+bun run design:check
+bun run design:update
 ```
 
 Keep project-specific rules in `AGENTS.md`, `UI.md`, `PRODUCT.md`, and `DESIGN.md`.

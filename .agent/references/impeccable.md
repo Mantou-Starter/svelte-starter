@@ -10,10 +10,10 @@ Official documentation:
 ## Project commands
 
 ```bash
-npm run design:install
-npm run design:update
-npm run design:check
-npm run design:detect
+bun run design:install
+bun run design:update
+bun run design:check
+bun run design:detect
 ```
 
 ## Context files
@@ -25,16 +25,16 @@ DESIGN.md   # visual system, tokens, component/style decisions
 
 Do not create fake generic content in either file just to satisfy the tool.
 
-## Relationship with shadcn-svelte
+## Relationship with StyleX
 
 Use Impeccable for visual direction, UX hierarchy, critique, layout, typography, color, motion, accessibility review, responsive review, and design-system extraction/documentation.
 
-Use shadcn-svelte for reusable Svelte UI primitives and established interactive behavior.
+Use semantic Svelte components with StyleX for reusable primitives.
 
 ```text
 Impeccable design decision
           ↓
-shadcn-svelte registry lookup
+StyleX
           ↓
 src/lib/components/ui
           ↓

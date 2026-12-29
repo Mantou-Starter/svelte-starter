@@ -25,19 +25,19 @@ src/lib/server/db/index.ts
 Generate SQL migrations:
 
 ```bash
-npm run db:generate
+bun run db:generate
 ```
 
 Apply locally:
 
 ```bash
-npm run db:migrate:local
+bun run db:migrate:local
 ```
 
 Apply to the bound remote database:
 
 ```bash
-npm run db:migrate:remote
+bun run db:migrate:remote
 ```
 
 SvelteKit server routes and server loads receive Cloudflare bindings through `platform.env`.
@@ -55,7 +55,7 @@ Do not access D1, KV, or R2 from browser code.
 `src/app.d.ts` defines the SvelteKit platform bindings for editor/check support. The project also exposes:
 
 ```bash
-npm run cf:typegen
+bun run cf:typegen
 ```
 
 Use Wrangler-generated bindings when project configuration becomes more specific.

@@ -1,6 +1,6 @@
 ---
 name: svelte-project
-description: Use for implementing, reviewing, debugging, or upgrading Svelte 5 and SvelteKit code in this repository. Covers async load, Remote Functions, current Svelte APIs, Cloudflare Workers, shadcn-svelte UI conventions, SEO, runtime sitemap behavior, and optional i18n.
+description: Use for implementing, reviewing, debugging, or upgrading Svelte 5 and SvelteKit code in this repository. Covers async load, Remote Functions, current Svelte APIs, Cloudflare Workers, StyleX UI conventions, SEO, runtime sitemap behavior, and optional i18n.
 ---
 
 # Svelte Project Skill
@@ -20,7 +20,7 @@ https://mcp.svelte.dev/mcp
 Local CLI fallback:
 
 ```bash
-npx @sveltejs/mcp
+bunx @sveltejs/mcp
 ```
 
 ## Required Svelte AI workflow
@@ -46,9 +46,8 @@ Whenever creating, editing, reviewing, or debugging `.svelte`, `.svelte.ts`, or 
 - Cloudflare Workers adapter
 - D1 + Drizzle, KV, R2
 - Zod Remote Function validation
-- Tailwind CSS 4
-- npm
-- shadcn-svelte
+- Bun
+- StyleX
 - runtime `/sitemap.xml`
 - page metadata through `<svelte:head>`
 - i18n-ready but single-language by default
@@ -127,13 +126,4 @@ Before altering these flags or upgrading Svelte/SvelteKit, consult current docs.
 
 ## UI workflow
 
-Before creating a reusable primitive:
-
-1. Read `UI.md` and `components.json`.
-2. Use the shadcn-svelte skill.
-3. Check the current shadcn-svelte registry.
-4. Add suitable primitives with `npm run ui:add -- <component>`.
-5. Compose product-specific UI in `src/lib/components/site` or feature-local components.
-6. Run Svelte autofixer on generated/modified Svelte files.
-
-See `.agent/skills/shadcn-svelte/SKILL.md`.
+See `UI.md` for StyleX usage and reusable Svelte components.

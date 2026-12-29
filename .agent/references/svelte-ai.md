@@ -18,7 +18,7 @@ The root `.mcp.json` configures the official remote Svelte MCP server.
 For clients that prefer local stdio transport:
 
 ```bash
-npx -y @sveltejs/mcp
+bunx -y @sveltejs/mcp
 ```
 
 ## Starter data policy
@@ -44,9 +44,9 @@ Inside a Remote Function, `getRequestEvent()` provides access to SvelteKit's cur
 For Svelte code:
 
 ```bash
-npx @sveltejs/mcp list-sections
-npx @sveltejs/mcp get-documentation "<section1>,<section2>"
-npx @sveltejs/mcp svelte-autofixer ./path/to/file.svelte
+bunx @sveltejs/mcp list-sections
+bunx @sveltejs/mcp get-documentation "<section1>,<section2>"
+bunx @sveltejs/mcp svelte-autofixer ./path/to/file.svelte
 ```
 
 The official `svelte-code-writer` skill requires the autofixer whenever creating, editing, or analyzing Svelte components or Svelte modules.

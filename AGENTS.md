@@ -54,7 +54,7 @@ Project MCP configuration:
 
 - Root config: `.mcp.json`
 - Svelte MCP: `https://mcp.svelte.dev/mcp`
-- Local CLI fallback: `npx @sveltejs/mcp`
+- Local CLI fallback: `bunx @sveltejs/mcp`
 
 When available, load the official `svelte-code-writer` and `svelte-core-bestpractices` skills for Svelte code.
 
@@ -69,9 +69,8 @@ When available, load the official `svelte-code-writer` and `svelte-core-bestprac
 - Cloudflare KV
 - Cloudflare R2
 - Zod for Remote Function input validation
-- Tailwind CSS 4
-- shadcn-svelte source-owned UI primitives
-- npm
+- Bun
+- StyleX
 - Impeccable for frontend design quality
 - Matt Pocock alignment/spec/TDD/review skills
 - runtime sitemap
@@ -79,16 +78,16 @@ When available, load the official `svelte-code-writer` and `svelte-core-bestprac
 
 ## Package manager
 
-Use npm as the canonical package manager.
+Use Bun as the canonical package manager.
 
 ```bash
-npm install
-npm run dev
-npm run check
-npm run build
+bun install
+bun run dev
+bun run check
+bun run build
 ```
 
-Do not add pnpm, Yarn, or Bun lockfiles unless the user explicitly changes the package-manager policy. Commit `package-lock.json` after a successful install and prefer `npm ci` in CI.
+Commit `bun.lock` and use `bun install --frozen-lockfile` in CI.
 
 ## Default data architecture
 
@@ -159,24 +158,7 @@ Do not casually remove these flags. When upgrading Svelte/SvelteKit, verify the 
 
 ## UI architecture
 
-```text
-routes / features
-      ↓
-src/lib/components/site
-      ↓
-src/lib/components/ui
-      ↓
-shadcn-svelte generated source
-```
-
-- Read `components.json` and `UI.md` before reusable UI work.
-- Check shadcn-svelte before building a common primitive manually.
-- Use `npm run ui:add -- <component...>`.
-- Preserve accessibility behavior and Bits UI semantics in generated primitives.
-- Use Impeccable for substantial design judgement.
-- Run Svelte autofixer after generated or modified Svelte files.
-
-See `.agent/skills/shadcn-svelte/SKILL.md`.
+Read `UI.md` before UI work. Use StyleX for component styling and run Svelte autofixer on changed components.
 
 ## Data and Cloudflare bindings
 
@@ -197,10 +179,10 @@ Do not expose D1/KV/R2 bindings to browser code.
 Use:
 
 ```bash
-npm run db:generate
-npm run db:migrate:local
-npm run db:migrate:remote
-npm run cf:typegen
+bun run db:generate
+bun run db:migrate:local
+bun run db:migrate:remote
+bun run cf:typegen
 ```
 
 See `docs/cloudflare-storage.md`.
@@ -226,8 +208,8 @@ The starter is i18n-ready, not multilingual by default. Do not enable locale-pre
 Before completing non-trivial work:
 
 ```bash
-npm run check
-npm run build
+bun run check
+bun run build
 ```
 
 For every changed Svelte file, run the official Svelte autofixer. For meaningful UI work, also use Impeccable detector when available.
