@@ -30,7 +30,7 @@ src/routes/layout.css
 ## Add components
 
 ```bash
-npm run ui:add -- button card dialog tabs
+bun run ui:add -- button card dialog tabs
 ```
 
 The CLI writes source into `src/lib/components/ui`. Generated source is project-owned and may be customized, but common primitive behavior and accessibility should be preserved.
@@ -40,7 +40,7 @@ The CLI writes source into `src/lib/components/ui`. Generated source is project-
 Install the upstream skill where supported:
 
 ```bash
-npm run ui:skill:install
+bun run ui:skill:install
 ```
 
 The upstream skill inspects `components.json`, existing components, icon configuration, aliases, and registry setup. The local `.agent/skills/shadcn-svelte/SKILL.md` adapter adds this repository's architectural rules.

@@ -10,10 +10,10 @@ Official documentation:
 ## Project commands
 
 ```bash
-npm run design:install
-npm run design:update
-npm run design:check
-npm run design:detect
+bun run design:install
+bun run design:update
+bun run design:check
+bun run design:detect
 ```
 
 ## Context files

@@ -13,16 +13,16 @@
     "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
     "check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
     "cf:typegen": "wrangler types",
-    "deploy": "npm run build && wrangler deploy",
+    "deploy": "bun run build && wrangler deploy",
     "db:generate": "drizzle-kit generate",
     "db:migrate:local": "wrangler d1 migrations apply DB --local",
     "db:migrate:remote": "wrangler d1 migrations apply DB --remote",
     "ui:init": "shadcn-svelte init",
     "ui:add": "shadcn-svelte add",
-    "ui:skill:install": "npx -y skills add huntabyte/shadcn-svelte",
-    "svelte:sections": "npx -y @sveltejs/mcp list-sections",
-    "svelte:docs": "npx -y @sveltejs/mcp get-documentation",
-    "svelte:fix": "npx -y @sveltejs/mcp svelte-autofixer",
+    "ui:skill:install": "bunx skills add huntabyte/shadcn-svelte",
+    "svelte:sections": "bunx @sveltejs/mcp list-sections",
+    "svelte:docs": "bunx @sveltejs/mcp get-documentation",
+    "svelte:fix": "bunx @sveltejs/mcp svelte-autofixer",
     "design:install": "impeccable install -y --providers=antigravity --scope=project",
     "design:update": "impeccable update",
     "design:check": "impeccable check",
@@ -52,5 +52,6 @@
     "typescript": "^6.0.3",
     "vite": "^8.3.0",
     "wrangler": "^4.136.3"
-  }
+  },
+  "packageManager": "bun@1.4.4"
 }

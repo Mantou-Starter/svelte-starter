@@ -39,7 +39,7 @@ This project uses:
 ## Add components
 
 ```bash
-npm run ui:add -- button card dialog tabs
+bun run ui:add -- button card dialog tabs
 ```
 
 Typical import:
@@ -66,7 +66,7 @@ Rules:
 For clients supporting the Skills installer:
 
 ```bash
-npm run ui:skill:install
+bun run ui:skill:install
 ```
 
 The upstream skill reads `components.json` to understand the framework, aliases, icon setup, registry configuration, and existing components. This local adapter contains project-specific rules; the upstream skill remains the source for current shadcn-svelte usage details.

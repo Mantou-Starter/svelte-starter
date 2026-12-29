@@ -37,7 +37,7 @@ https://github.com/mattpocock/skills
 - Zod
 - Tailwind CSS 4
 - shadcn-svelte
-- npm
+- Bun
 - official Svelte AI/MCP workflow
 - Impeccable design workflow
 - Matt Pocock intent/spec/TDD/review skills
@@ -49,12 +49,12 @@ https://github.com/mattpocock/skills
 ## Start
 
 ```bash
-npm install
+bun install
 cp .env.example .env
-npm run dev
+bun run dev
 ```
 
-After the first successful install, commit `package-lock.json`. CI/deployment should then prefer `npm ci`.
+Use `bun install --frozen-lockfile` in CI.
 
 ## Default data flow
 
@@ -159,9 +159,9 @@ drizzle.config.ts
 Workflow:
 
 ```bash
-npm run db:generate
-npm run db:migrate:local
-npm run db:migrate:remote
+bun run db:generate
+bun run db:migrate:local
+bun run db:migrate:remote
 ```
 
 See `docs/cloudflare-storage.md`.
@@ -187,9 +187,9 @@ svelte → https://mcp.svelte.dev/mcp
 For Svelte code:
 
 ```bash
-npm run svelte:sections
-npm run svelte:docs -- "<section1>,<section2>"
-npm run svelte:fix -- ./src/routes/+page.svelte
+bun run svelte:sections
+bun run svelte:docs -- "<section1>,<section2>"
+bun run svelte:fix -- ./src/routes/+page.svelte
 ```
 
 The official `svelte-code-writer` and `svelte-core-bestpractices` skills should be loaded when supported.
@@ -209,36 +209,36 @@ shadcn-svelte registry source
 `components.json` is preconfigured for SvelteKit + Tailwind 4 with the `new-york` style.
 
 ```bash
-npm run ui:add -- button card dialog tabs
-npm run ui:skill:install
+bun run ui:add -- button card dialog tabs
+bun run ui:skill:install
 ```
 
 ## Useful commands
 
 ```bash
-npm run dev
-npm run check
-npm run build
-npm run deploy
+bun run dev
+bun run check
+bun run build
+bun run deploy
 
-npm run cf:typegen
+bun run cf:typegen
 
-npm run db:generate
-npm run db:migrate:local
-npm run db:migrate:remote
+bun run db:generate
+bun run db:migrate:local
+bun run db:migrate:remote
 
-npm run ui:init
-npm run ui:add -- button card dialog tabs
-npm run ui:skill:install
+bun run ui:init
+bun run ui:add -- button card dialog tabs
+bun run ui:skill:install
 
-npm run svelte:sections
-npm run svelte:docs -- "remote-functions,load"
-npm run svelte:fix -- ./src/routes/+page.svelte
+bun run svelte:sections
+bun run svelte:docs -- "remote-functions,load"
+bun run svelte:fix -- ./src/routes/+page.svelte
 
-npm run design:install
-npm run design:check
-npm run design:update
-npm run design:detect
+bun run design:install
+bun run design:check
+bun run design:update
+bun run design:detect
 ```
 
 ## Agent structure
@@ -272,7 +272,7 @@ AGENTS.md
 ## Notes
 
 - Node 22.18+ is the project baseline.
-- npm is the canonical package manager.
+- Bun is the canonical package manager.
 - The local Markdown spec tracker is the portable default.
 - Do not let an agent silently invent missing product/design standards.
 - Facts should be researched by the agent; decisions belong to the user.

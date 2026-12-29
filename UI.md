@@ -47,9 +47,9 @@ Site components compose `$lib/components/ui` primitives.
 ## CLI workflow
 
 ```bash
-npm run ui:init
-npm run ui:add -- button card dialog tabs
-npm run ui:skill:install
+bun run ui:init
+bun run ui:add -- button card dialog tabs
+bun run ui:skill:install
 ```
 
 Typical import:

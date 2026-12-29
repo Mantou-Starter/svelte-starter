@@ -15,8 +15,8 @@ Official source:
 - https://github.com/pbakaus/impeccable
 
 ```bash
-npm run design:install
-npm run design:update
+bun run design:install
+bun run design:update
 ```
 
 ## Project context order
@@ -56,21 +56,21 @@ shadcn-svelte registry source
 Before shipping meaningful UI changes:
 
 ```bash
-npm run design:detect
+bun run design:detect
 ```
 
 Focused targets:
 
 ```bash
-npx impeccable detect src/routes/+page.svelte
-npx impeccable detect http://localhost:5173
+bunx impeccable detect src/routes/+page.svelte
+bunx impeccable detect http://localhost:5173
 ```
 
 ## Upstream synchronization
 
 ```bash
-npm run design:check
-npm run design:update
+bun run design:check
+bun run design:update
 ```
 
 Keep project-specific rules in `AGENTS.md`, `UI.md`, `PRODUCT.md`, and `DESIGN.md`.

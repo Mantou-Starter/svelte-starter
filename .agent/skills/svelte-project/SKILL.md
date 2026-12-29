@@ -20,7 +20,7 @@ https://mcp.svelte.dev/mcp
 Local CLI fallback:
 
 ```bash
-npx @sveltejs/mcp
+bunx @sveltejs/mcp
 ```
 
 ## Required Svelte AI workflow
@@ -47,7 +47,7 @@ Whenever creating, editing, reviewing, or debugging `.svelte`, `.svelte.ts`, or 
 - D1 + Drizzle, KV, R2
 - Zod Remote Function validation
 - Tailwind CSS 4
-- npm
+- Bun
 - shadcn-svelte
 - runtime `/sitemap.xml`
 - page metadata through `<svelte:head>`
@@ -132,7 +132,7 @@ Before creating a reusable primitive:
 1. Read `UI.md` and `components.json`.
 2. Use the shadcn-svelte skill.
 3. Check the current shadcn-svelte registry.
-4. Add suitable primitives with `npm run ui:add -- <component>`.
+4. Add suitable primitives with `bun run ui:add -- <component>`.
 5. Compose product-specific UI in `src/lib/components/site` or feature-local components.
 6. Run Svelte autofixer on generated/modified Svelte files.
 
