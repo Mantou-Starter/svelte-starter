@@ -1,9 +1,9 @@
-import type { SitemapItemLoose } from 'sitemap';
+import { EnumChangefreq, type SitemapItemLoose } from 'sitemap';
 
 export const getSitemapEntries = (): SitemapItemLoose[] => [
   {
     url: '/',
-    changefreq: 'weekly',
+    changefreq: EnumChangefreq.WEEKLY,
     priority: 1
   }
 ];
