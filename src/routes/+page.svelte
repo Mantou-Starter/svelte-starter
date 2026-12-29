@@ -40,6 +40,7 @@
     >
       Remote function example
     </a>
+    <a {...ui.link} href={resolve('/markdown')}>Markdown example</a>
     <a
       {...ui.link}
       href="https://svelte.dev/docs/kit/remote-functions"

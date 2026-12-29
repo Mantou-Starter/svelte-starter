@@ -55,6 +55,22 @@ bun run dev
 
 Use `bun install --frozen-lockfile` in CI.
 
+## Markdown
+
+Run `bun run dev` and open [/markdown](http://localhost:5173/markdown).
+Create `src/routes/guide/+page.md` to serve a page at `/guide`.
+You can also import a Markdown file as a component in a Svelte file.
+
+```svelte
+<script lang="ts">
+  import Article from './article.md';
+</script>
+
+<Article />
+```
+
+mdsvex compiles Markdown as Svelte. Only include trusted project files.
+
 ## Default data flow
 
 ```text
